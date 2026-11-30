@@ -1,6 +1,6 @@
 {
- "updated": "2026.11.29",
- "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.11.29 기준)에서 가져왔습니다.",
+ "updated": "2026.11.30",
+ "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.11.30 기준)에서 가져왔습니다.",
  "hero": {
   "eyebrow": "호기심 많은 중년 아재의",
   "titleHtml": "늦깎이<br><em>지구촌</em> 탐구생활",
@@ -26,6 +26,14 @@
   "foot": "편명 숫자 = 최근 글 50편 중 해당 카테고리 글 수 · 행을 누르면 블로그 글로 이동합니다",
   "rows": [
    {
+    "code": "FTH 008",
+    "dest": "신앙생활",
+    "url": "https://blog.naver.com/joekang/224497666086",
+    "title": "[주일예배] 26.11.29 두 번째 생일, 새로운 생명으로 살아간다는 것",
+    "date": "11.30",
+    "status": "boarding"
+   },
+   {
     "code": "BKS 005",
     "dest": "독서 · 책",
     "url": "https://blog.naver.com/joekang/224492562185",
@@ -50,7 +58,7 @@
     "status": "ontime"
    },
    {
-    "code": "ESY 007",
+    "code": "ESY 006",
     "dest": "일상 생각 · 에세이",
     "url": "https://blog.naver.com/joekang/224453868373",
     "title": "나이가 들면 쉽게 상처받는다",
@@ -62,14 +70,6 @@
     "dest": "스타트업 + 글로벌",
     "url": "https://blog.naver.com/joekang/224444702267",
     "title": "택시 위치도 보이는 시대, 부모님 위치는요?모두의창업에 도전하는 Keep121 이야기",
-    "date": "10.17",
-    "status": "ontime"
-   },
-   {
-    "code": "FTH 007",
-    "dest": "신앙생활",
-    "url": "https://blog.naver.com/joekang/224444603930",
-    "title": "26.10.17 사랑의교회 토비새 말씀 정리",
     "date": "10.17",
     "status": "ontime"
    }
@@ -357,6 +357,11 @@
    "category": "신앙생활",
    "posts": [
     {
+     "url": "https://blog.naver.com/joekang/224497666086",
+     "title": "[주일예배] 26.11.29 두 번째 생일, 새로운 생명으로 살아간다는 것",
+     "date": "11.30"
+    },
+    {
      "url": "https://blog.naver.com/joekang/224444603930",
      "title": "26.10.17 사랑의교회 토비새 말씀 정리",
      "date": "10.17"
@@ -365,11 +370,6 @@
      "url": "https://blog.naver.com/joekang/224430065700",
      "title": "26.10.3 토비새 금식과 기도",
      "date": "10.03"
-    },
-    {
-     "url": "https://blog.naver.com/joekang/224395904887",
-     "title": "하나님은 어떤 간증을 더 사랑하실까",
-     "date": "08.31"
     }
    ]
   }
