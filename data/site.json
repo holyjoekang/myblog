@@ -1,6 +1,6 @@
 {
- "updated": "2026.12.05",
- "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.05 기준)에서 가져왔습니다.",
+ "updated": "2026.12.06",
+ "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.06 기준)에서 가져왔습니다.",
  "hero": {
   "eyebrow": "호기심 많은 중년 아재의",
   "titleHtml": "늦깎이<br><em>지구촌</em> 탐구생활",
@@ -26,7 +26,15 @@
   "foot": "편명 숫자 = 최근 글 50편 중 해당 카테고리 글 수 · 행을 누르면 블로그 글로 이동합니다",
   "rows": [
    {
-    "code": "FTH 008",
+    "code": "AIX 013",
+    "dest": "AI · Tech 인사이트",
+    "url": "https://blog.naver.com/joekang/224505816959",
+    "title": "아내에게 피클로 전화를 걸어 보고 알았습니다",
+    "date": "12.06",
+    "status": "boarding"
+   },
+   {
+    "code": "FTH 007",
     "dest": "신앙생활",
     "url": "https://blog.naver.com/joekang/224497666086",
     "title": "[주일예배] 26.11.29 두 번째 생일, 새로운 생명으로 살아간다는 것",
@@ -39,7 +47,7 @@
     "url": "https://blog.naver.com/joekang/224492562185",
     "title": "[독서노트 1/2] 테오, 인생의 마지막에 무엇을 나누고 싶으신가요?",
     "date": "11.26",
-    "status": "boarding"
+    "status": "ontime"
    },
    {
     "code": "TRV 014",
@@ -47,14 +55,6 @@
     "url": "https://blog.naver.com/joekang/224490848342",
     "title": "중국 청두 미슐랭 1스타 맛집, '마왕즈(马旺子)'에서 제대로 맛본 쓰촨의 한 상",
     "date": "11.25",
-    "status": "boarding"
-   },
-   {
-    "code": "AIX 012",
-    "dest": "AI · Tech 인사이트",
-    "url": "https://blog.naver.com/joekang/224470756669",
-    "title": "AI 시대, 더 귀해지는 것은 사람의 판단력이다",
-    "date": "11.09",
     "status": "ontime"
    },
    {
@@ -242,6 +242,12 @@
   },
   "posts": [
    {
+    "url": "https://blog.naver.com/joekang/224505816959",
+    "title": "아내에게 피클로 전화를 걸어 보고 알았습니다",
+    "date": "12.06",
+    "sub": ""
+   },
+   {
     "url": "https://blog.naver.com/joekang/224470756669",
     "title": "AI 시대, 더 귀해지는 것은 사람의 판단력이다",
     "date": "11.09",
@@ -270,12 +276,6 @@
     "title": "AI에게 \"물어보기\"와 \"맡기기\"는 다르더군요 — Claude Chat, Cowork, Code 정리",
     "date": "09.13",
     "sub": "\"채팅이랑 뭐가 달라요?\" 주변에서 꼭 나오는 질문에 대한 답."
-   },
-   {
-    "url": "https://blog.naver.com/joekang/224409909188",
-    "title": "Claude 사용량, 왜 자꾸 한도에 걸릴까?",
-    "date": "09.13",
-    "sub": "Pro 플랜 실제 사용량 화면으로 살펴본 한도의 원리."
    }
   ],
   "category": "AI , Tech 인사이트"
