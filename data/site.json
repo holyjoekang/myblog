@@ -1,6 +1,6 @@
 {
- "updated": "2026.12.19",
- "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.19 기준)에서 가져왔습니다.",
+ "updated": "2026.12.20",
+ "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.20 기준)에서 가져왔습니다.",
  "hero": {
   "eyebrow": "호기심 많은 중년 아재의",
   "titleHtml": "늦깎이<br><em>지구촌</em> 탐구생활",
@@ -26,20 +26,28 @@
   "foot": "편명 숫자 = 최근 글 50편 중 해당 카테고리 글 수 · 행을 누르면 블로그 글로 이동합니다",
   "rows": [
    {
-    "code": "AIX 010",
+    "code": "ESY 006",
+    "dest": "일상 생각 · 에세이",
+    "url": "https://blog.naver.com/joekang/224523056826",
+    "title": "2026년 한 해를 마무리하며, 여섯 번의 여행 끝에 남은 사진 한 장",
+    "date": "12.19",
+    "status": "boarding"
+   },
+   {
+    "code": "AIX 005",
     "dest": "AI · Tech 인사이트",
     "url": "https://blog.naver.com/joekang/224505816959",
     "title": "아내에게 피클로 전화를 걸어 보고 알았습니다",
     "date": "12.06",
-    "status": "boarding"
+    "status": "ontime"
    },
    {
-    "code": "FTH 006",
+    "code": "FTH 003",
     "dest": "신앙생활",
     "url": "https://blog.naver.com/joekang/224497666086",
     "title": "[주일예배] 26.11.29 두 번째 생일, 새로운 생명으로 살아간다는 것",
     "date": "11.30",
-    "status": "boarding"
+    "status": "ontime"
    },
    {
     "code": "BKS 005",
@@ -50,7 +58,7 @@
     "status": "ontime"
    },
    {
-    "code": "TRV 014",
+    "code": "TRV 012",
     "dest": "달리기 · 여행 · 맛집",
     "url": "https://blog.naver.com/joekang/224490848342",
     "title": "중국 청두 미슐랭 1스타 맛집, '마왕즈(马旺子)'에서 제대로 맛본 쓰촨의 한 상",
@@ -58,15 +66,7 @@
     "status": "ontime"
    },
    {
-    "code": "ESY 005",
-    "dest": "일상 생각 · 에세이",
-    "url": "https://blog.naver.com/joekang/224453868373",
-    "title": "나이가 들면 쉽게 상처받는다",
-    "date": "10.26",
-    "status": "ontime"
-   },
-   {
-    "code": "GLB 003",
+    "code": "GLB 001",
     "dest": "스타트업 + 글로벌",
     "url": "https://blog.naver.com/joekang/224444702267",
     "title": "택시 위치도 보이는 시대, 부모님 위치는요?모두의창업에 도전하는 Keep121 이야기",
@@ -270,12 +270,6 @@
     "title": "토큰이 뭐길래? AI를 제대로 쓰려면 꼭 알아야 할 토큰 이야기",
     "date": "09.13",
     "sub": "버스 토큰이 생각난다면 당신은 50플러스."
-   },
-   {
-    "url": "https://blog.naver.com/joekang/224409917433",
-    "title": "AI에게 \"물어보기\"와 \"맡기기\"는 다르더군요 — Claude Chat, Cowork, Code 정리",
-    "date": "09.13",
-    "sub": "\"채팅이랑 뭐가 달라요?\" 주변에서 꼭 나오는 질문에 대한 답."
    }
   ],
   "category": "AI , Tech 인사이트"
@@ -334,6 +328,11 @@
    "category": "일상 생각,에세이",
    "posts": [
     {
+     "url": "https://blog.naver.com/joekang/224523056826",
+     "title": "2026년 한 해를 마무리하며, 여섯 번의 여행 끝에 남은 사진 한 장",
+     "date": "12.19"
+    },
+    {
      "url": "https://blog.naver.com/joekang/224453868373",
      "title": "나이가 들면 쉽게 상처받는다",
      "date": "10.26"
@@ -342,11 +341,6 @@
      "url": "https://blog.naver.com/joekang/224452770614",
      "title": "세 번째 30년, 이제 받은 것을 돌려줄 시간입니다",
      "date": "10.25"
-    },
-    {
-     "url": "https://blog.naver.com/joekang/224440703386",
-     "title": "말레이시아 여행을 마치고 돌아온 서울, 한강 산책에서 발견한 행복",
-     "date": "10.13"
     }
    ]
   },
