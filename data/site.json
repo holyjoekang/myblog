@@ -1,6 +1,6 @@
 {
- "updated": "2026.12.20",
- "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.20 기준)에서 가져왔습니다.",
+ "updated": "2026.12.21",
+ "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.21 기준)에서 가져왔습니다.",
  "hero": {
   "eyebrow": "호기심 많은 중년 아재의",
   "titleHtml": "늦깎이<br><em>지구촌</em> 탐구생활",
@@ -26,20 +26,20 @@
   "foot": "편명 숫자 = 최근 글 50편 중 해당 카테고리 글 수 · 행을 누르면 블로그 글로 이동합니다",
   "rows": [
    {
+    "code": "AIX 005",
+    "dest": "AI · Tech 인사이트",
+    "url": "https://blog.naver.com/joekang/224524026937",
+    "title": "AI 에이전트들의 경쟁, 결국 에이전트가 시킨 일을 했습니다",
+    "date": "12.20",
+    "status": "boarding"
+   },
+   {
     "code": "ESY 006",
     "dest": "일상 생각 · 에세이",
     "url": "https://blog.naver.com/joekang/224523056826",
     "title": "2026년 한 해를 마무리하며, 여섯 번의 여행 끝에 남은 사진 한 장",
     "date": "12.19",
     "status": "boarding"
-   },
-   {
-    "code": "AIX 005",
-    "dest": "AI · Tech 인사이트",
-    "url": "https://blog.naver.com/joekang/224505816959",
-    "title": "아내에게 피클로 전화를 걸어 보고 알았습니다",
-    "date": "12.06",
-    "status": "ontime"
    },
    {
     "code": "FTH 003",
@@ -242,6 +242,12 @@
   },
   "posts": [
    {
+    "url": "https://blog.naver.com/joekang/224524026937",
+    "title": "AI 에이전트들의 경쟁, 결국 에이전트가 시킨 일을 했습니다",
+    "date": "12.20",
+    "sub": ""
+   },
+   {
     "url": "https://blog.naver.com/joekang/224505816959",
     "title": "아내에게 피클로 전화를 걸어 보고 알았습니다",
     "date": "12.06",
@@ -264,12 +270,6 @@
     "title": "코딩을 몰라도 여행 사이트를 만든다? 클로드 코드로 만든 나의 30년 여행 기록",
     "date": "10.05",
     "sub": ""
-   },
-   {
-    "url": "https://blog.naver.com/joekang/224409930234",
-    "title": "토큰이 뭐길래? AI를 제대로 쓰려면 꼭 알아야 할 토큰 이야기",
-    "date": "09.13",
-    "sub": "버스 토큰이 생각난다면 당신은 50플러스."
    }
   ],
   "category": "AI , Tech 인사이트"
