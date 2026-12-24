@@ -1,6 +1,6 @@
 {
- "updated": "2026.12.23",
- "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.23 기준)에서 가져왔습니다.",
+ "updated": "2026.12.24",
+ "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.24 기준)에서 가져왔습니다.",
  "hero": {
   "eyebrow": "호기심 많은 중년 아재의",
   "titleHtml": "늦깎이<br><em>지구촌</em> 탐구생활",
@@ -26,11 +26,11 @@
   "foot": "편명 숫자 = 최근 글 50편 중 해당 카테고리 글 수 · 행을 누르면 블로그 글로 이동합니다",
   "rows": [
    {
-    "code": "AIX 005",
+    "code": "AIX 006",
     "dest": "AI · Tech 인사이트",
-    "url": "https://blog.naver.com/joekang/224524026937",
-    "title": "AI 에이전트들의 경쟁, 결국 에이전트가 시킨 일을 했습니다",
-    "date": "12.20",
+    "url": "https://blog.naver.com/joekang/224528264115",
+    "title": "올 한 해 도대체 뭘 했을까요? AI에게 물어봤습니다",
+    "date": "12.23",
     "status": "boarding"
    },
    {
@@ -58,7 +58,7 @@
     "status": "ontime"
    },
    {
-    "code": "TRV 012",
+    "code": "TRV 011",
     "dest": "달리기 · 여행 · 맛집",
     "url": "https://blog.naver.com/joekang/224490848342",
     "title": "중국 청두 미슐랭 1스타 맛집, '마왕즈(马旺子)'에서 제대로 맛본 쓰촨의 한 상",
@@ -241,6 +241,12 @@
    }
   },
   "posts": [
+   {
+    "url": "https://blog.naver.com/joekang/224528264115",
+    "title": "올 한 해 도대체 뭘 했을까요? AI에게 물어봤습니다",
+    "date": "12.23",
+    "sub": ""
+   },
    {
     "url": "https://blog.naver.com/joekang/224524026937",
     "title": "AI 에이전트들의 경쟁, 결국 에이전트가 시킨 일을 했습니다",
