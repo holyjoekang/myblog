@@ -1,6 +1,6 @@
 {
- "updated": "2026.12.25",
- "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.25 기준)에서 가져왔습니다.",
+ "updated": "2026.12.26",
+ "footNote": "디자인 초안 · 글과 사진은 네이버 블로그 RSS(최근 50편, 2026.12.26 기준)에서 가져왔습니다.",
  "hero": {
   "eyebrow": "호기심 많은 중년 아재의",
   "titleHtml": "늦깎이<br><em>지구촌</em> 탐구생활",
@@ -26,28 +26,28 @@
   "foot": "편명 숫자 = 최근 글 50편 중 해당 카테고리 글 수 · 행을 누르면 블로그 글로 이동합니다",
   "rows": [
    {
+    "code": "ESY 006",
+    "dest": "일상 생각 · 에세이",
+    "url": "https://blog.naver.com/joekang/224531222213",
+    "title": "아빠는 막내야! 크리스마스이브에 롯데월드에서 탄생한 노래",
+    "date": "12.26",
+    "status": "boarding"
+   },
+   {
+    "code": "FTH 004",
+    "dest": "신앙생활",
+    "url": "https://blog.naver.com/joekang/224531212005",
+    "title": "2026년 성탄절, 은혜와 축복이 넘쳤던 성탄예배",
+    "date": "12.26",
+    "status": "boarding"
+   },
+   {
     "code": "AIX 006",
     "dest": "AI · Tech 인사이트",
     "url": "https://blog.naver.com/joekang/224528264115",
     "title": "올 한 해 도대체 뭘 했을까요? AI에게 물어봤습니다",
     "date": "12.23",
     "status": "boarding"
-   },
-   {
-    "code": "ESY 006",
-    "dest": "일상 생각 · 에세이",
-    "url": "https://blog.naver.com/joekang/224523056826",
-    "title": "2026년 한 해를 마무리하며, 여섯 번의 여행 끝에 남은 사진 한 장",
-    "date": "12.19",
-    "status": "boarding"
-   },
-   {
-    "code": "FTH 003",
-    "dest": "신앙생활",
-    "url": "https://blog.naver.com/joekang/224497666086",
-    "title": "[주일예배] 26.11.29 두 번째 생일, 새로운 생명으로 살아간다는 것",
-    "date": "11.30",
-    "status": "ontime"
    },
    {
     "code": "BKS 005",
@@ -334,6 +334,11 @@
    "category": "일상 생각,에세이",
    "posts": [
     {
+     "url": "https://blog.naver.com/joekang/224531222213",
+     "title": "아빠는 막내야! 크리스마스이브에 롯데월드에서 탄생한 노래",
+     "date": "12.26"
+    },
+    {
      "url": "https://blog.naver.com/joekang/224523056826",
      "title": "2026년 한 해를 마무리하며, 여섯 번의 여행 끝에 남은 사진 한 장",
      "date": "12.19"
@@ -342,11 +347,6 @@
      "url": "https://blog.naver.com/joekang/224453868373",
      "title": "나이가 들면 쉽게 상처받는다",
      "date": "10.26"
-    },
-    {
-     "url": "https://blog.naver.com/joekang/224452770614",
-     "title": "세 번째 30년, 이제 받은 것을 돌려줄 시간입니다",
-     "date": "10.25"
     }
    ]
   },
@@ -357,6 +357,11 @@
    "category": "신앙생활",
    "posts": [
     {
+     "url": "https://blog.naver.com/joekang/224531212005",
+     "title": "2026년 성탄절, 은혜와 축복이 넘쳤던 성탄예배",
+     "date": "12.26"
+    },
+    {
      "url": "https://blog.naver.com/joekang/224497666086",
      "title": "[주일예배] 26.11.29 두 번째 생일, 새로운 생명으로 살아간다는 것",
      "date": "11.30"
@@ -365,11 +370,6 @@
      "url": "https://blog.naver.com/joekang/224444603930",
      "title": "26.10.17 사랑의교회 토비새 말씀 정리",
      "date": "10.17"
-    },
-    {
-     "url": "https://blog.naver.com/joekang/224430065700",
-     "title": "26.10.3 토비새 금식과 기도",
-     "date": "10.03"
     }
    ]
   }
